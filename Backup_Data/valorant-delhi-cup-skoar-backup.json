@@ -1,0 +1,618 @@
+{
+  "name": "valorant delhi cup skoar",
+  "participants": [
+    {
+      "id": "96598fb2-79de-4c2b-a2d5-0041233b335e",
+      "name": "IMS ENGINEERING COLLEGE, GHAZIABAD"
+    },
+    {
+      "id": "84632e53-fd65-46f3-9b29-db0bb0c0b739",
+      "name": "SRM NCR"
+    },
+    {
+      "id": "1d778017-566f-4140-927a-4fa794ee9d83",
+      "name": "AMITY UNIVERSITY, NOIDA"
+    },
+    {
+      "id": "79553244-738a-4e2f-92a8-854980685d2c",
+      "name": "GD GOENKA UNIVERSITY"
+    },
+    {
+      "id": "5200c871-8f0e-47da-99c0-f4e0d1d065aa",
+      "name": "Keshav mahavidyalaya, university of delhi"
+    },
+    {
+      "id": "b4cd24d4-0e9e-4e29-ba95-011e9504622f",
+      "name": "KRMU"
+    },
+    {
+      "id": "6dba897b-03db-4786-b7ca-b4818f40c700",
+      "name": "DGI"
+    },
+    {
+      "id": "577f77c9-3700-4896-a701-2a5cc4a64bde",
+      "name": "Sharda University"
+    },
+    {
+      "id": "271cbadb-d762-4fb3-a818-acecd6781787",
+      "name": "NIET"
+    },
+    {
+      "id": "fcf8ed8f-5bc6-447f-8857-37946f308af9",
+      "name": "Shree Guru Gobind Singh Tricentenary University"
+    },
+    {
+      "id": "5e803fb8-219e-4cbf-ae4a-4c05f91c5211",
+      "name": "Lingaya's Vidyapeeth"
+    },
+    {
+      "id": "37ed1aee-1fe4-4ab3-84ca-9d5834b22143",
+      "name": "BVIMR"
+    },
+    {
+      "id": "0f838b26-303b-4160-959a-064d10b6718f",
+      "name": "Bennett University"
+    },
+    {
+      "id": "661189ec-0850-40f2-8a88-47e187f9913e",
+      "name": "Rishihood University"
+    },
+    {
+      "id": "51e71fe4-99e5-417d-a415-f619608be00d",
+      "name": "BML Munjal University"
+    },
+    {
+      "id": "43849dea-ade4-4bfe-a7f3-312acd54e4ec",
+      "name": "GBPEC"
+    },
+    {
+      "id": "4f9da71e-75a0-4a0a-b820-a9dcf52bbe15",
+      "name": "VIPS"
+    },
+    {
+      "id": "0d7dbb2c-8d37-46ed-ae35-719ca31b70b4",
+      "name": "Shree Guru Gobind Singh Tricentenary University"
+    },
+    {
+      "id": "8a23835c-99dc-4ca3-a2ed-f1244d6f99af",
+      "name": "Hansraj"
+    },
+    {
+      "id": "61ccd8af-efd3-401f-a3f8-0ffdfddf527b",
+      "name": "Guru Tech Bahadur Institute of Technology"
+    },
+    {
+      "id": "e249a5d2-b84c-40cf-a5a0-b744172ec1cb",
+      "name": "Panipat Institute of Engineering and Technology"
+    },
+    {
+      "id": "f2585f5a-59f6-4e11-ad39-f88b6a91fc42",
+      "name": "ABES Engineering College"
+    },
+    {
+      "id": "23826847-1cec-49b6-93f8-0042db552b0f",
+      "name": "Motilal Nehru College"
+    },
+    {
+      "id": "64faaf3a-684c-42e3-bf4d-e65fbc8a13bc",
+      "name": "Indraprastha Engineering College"
+    },
+    {
+      "id": "3c7ddf6f-88eb-41f7-a197-8a2b8f60635a",
+      "name": "THE NORTHCAP UNIVERSITY GURGAON"
+    },
+    {
+      "id": "6d3d2841-f27a-4afa-9a9c-34cdc837585b",
+      "name": "PGDAV"
+    },
+    {
+      "id": "51f7a1af-41c8-4a12-a46a-1211a5f62f7c",
+      "name": "NIIT Neemrana"
+    },
+    {
+      "id": "2c940c0d-fb4f-4d1d-a6bc-9067d34e7701",
+      "name": "Ajay Kumar Garg  engineering college, Uttar Pradesh"
+    },
+    {
+      "id": "f9ed3784-0324-4c39-ab50-6db29cce6444",
+      "name": "MSI"
+    },
+    {
+      "id": "463946ed-dd92-4a81-a018-225a87db6f8c",
+      "name": "Eshan College of Management & Engineering"
+    },
+    {
+      "id": "887b2bff-76f2-4579-a3b3-e929197da16e",
+      "name": "ITS Engineering College"
+    },
+    {
+      "id": "75c0ae72-912e-408c-ae69-510d54d20939",
+      "name": "KIPM College of Engineering and Technology"
+    }
+  ],
+  "rounds": [
+    {
+      "index": 0,
+      "name": "Opening Round",
+      "matches": [
+        {
+          "id": "r0-m0",
+          "roundIndex": 0,
+          "matchIndex": 0,
+          "participantA": {
+            "id": "96598fb2-79de-4c2b-a2d5-0041233b335e",
+            "name": "IMS ENGINEERING COLLEGE, GHAZIABAD"
+          },
+          "participantB": {
+            "id": "84632e53-fd65-46f3-9b29-db0bb0c0b739",
+            "name": "SRM NCR"
+          },
+          "winnerId": "84632e53-fd65-46f3-9b29-db0bb0c0b739",
+          "nextMatchId": "r1-m0",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r0-m1",
+          "roundIndex": 0,
+          "matchIndex": 1,
+          "participantA": {
+            "id": "1d778017-566f-4140-927a-4fa794ee9d83",
+            "name": "AMITY UNIVERSITY, NOIDA"
+          },
+          "participantB": {
+            "id": "79553244-738a-4e2f-92a8-854980685d2c",
+            "name": "GD GOENKA UNIVERSITY"
+          },
+          "winnerId": "1d778017-566f-4140-927a-4fa794ee9d83",
+          "nextMatchId": "r1-m0",
+          "nextMatchSlot": "B"
+        },
+        {
+          "id": "r0-m2",
+          "roundIndex": 0,
+          "matchIndex": 2,
+          "participantA": {
+            "id": "5200c871-8f0e-47da-99c0-f4e0d1d065aa",
+            "name": "Keshav mahavidyalaya, university of delhi"
+          },
+          "participantB": {
+            "id": "b4cd24d4-0e9e-4e29-ba95-011e9504622f",
+            "name": "KRMU"
+          },
+          "winnerId": "b4cd24d4-0e9e-4e29-ba95-011e9504622f",
+          "nextMatchId": "r1-m1",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r0-m3",
+          "roundIndex": 0,
+          "matchIndex": 3,
+          "participantA": {
+            "id": "6dba897b-03db-4786-b7ca-b4818f40c700",
+            "name": "DGI"
+          },
+          "participantB": {
+            "id": "577f77c9-3700-4896-a701-2a5cc4a64bde",
+            "name": "Sharda University"
+          },
+          "winnerId": "6dba897b-03db-4786-b7ca-b4818f40c700",
+          "nextMatchId": "r1-m1",
+          "nextMatchSlot": "B"
+        },
+        {
+          "id": "r0-m4",
+          "roundIndex": 0,
+          "matchIndex": 4,
+          "participantA": {
+            "id": "271cbadb-d762-4fb3-a818-acecd6781787",
+            "name": "NIET"
+          },
+          "participantB": {
+            "id": "fcf8ed8f-5bc6-447f-8857-37946f308af9",
+            "name": "Shree Guru Gobind Singh Tricentenary University"
+          },
+          "winnerId": "271cbadb-d762-4fb3-a818-acecd6781787",
+          "nextMatchId": "r1-m2",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r0-m5",
+          "roundIndex": 0,
+          "matchIndex": 5,
+          "participantA": {
+            "id": "5e803fb8-219e-4cbf-ae4a-4c05f91c5211",
+            "name": "Lingaya's Vidyapeeth"
+          },
+          "participantB": {
+            "id": "37ed1aee-1fe4-4ab3-84ca-9d5834b22143",
+            "name": "BVIMR"
+          },
+          "winnerId": "37ed1aee-1fe4-4ab3-84ca-9d5834b22143",
+          "nextMatchId": "r1-m2",
+          "nextMatchSlot": "B"
+        },
+        {
+          "id": "r0-m6",
+          "roundIndex": 0,
+          "matchIndex": 6,
+          "participantA": {
+            "id": "0f838b26-303b-4160-959a-064d10b6718f",
+            "name": "Bennett University"
+          },
+          "participantB": {
+            "id": "661189ec-0850-40f2-8a88-47e187f9913e",
+            "name": "Rishihood University"
+          },
+          "winnerId": "0f838b26-303b-4160-959a-064d10b6718f",
+          "nextMatchId": "r1-m3",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r0-m7",
+          "roundIndex": 0,
+          "matchIndex": 7,
+          "participantA": {
+            "id": "51e71fe4-99e5-417d-a415-f619608be00d",
+            "name": "BML Munjal University"
+          },
+          "participantB": {
+            "id": "43849dea-ade4-4bfe-a7f3-312acd54e4ec",
+            "name": "GBPEC"
+          },
+          "winnerId": "43849dea-ade4-4bfe-a7f3-312acd54e4ec",
+          "nextMatchId": "r1-m3",
+          "nextMatchSlot": "B"
+        },
+        {
+          "id": "r0-m8",
+          "roundIndex": 0,
+          "matchIndex": 8,
+          "participantA": {
+            "id": "4f9da71e-75a0-4a0a-b820-a9dcf52bbe15",
+            "name": "VIPS"
+          },
+          "participantB": {
+            "id": "0d7dbb2c-8d37-46ed-ae35-719ca31b70b4",
+            "name": "Shree Guru Gobind Singh Tricentenary University"
+          },
+          "winnerId": "4f9da71e-75a0-4a0a-b820-a9dcf52bbe15",
+          "nextMatchId": "r1-m4",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r0-m9",
+          "roundIndex": 0,
+          "matchIndex": 9,
+          "participantA": {
+            "id": "8a23835c-99dc-4ca3-a2ed-f1244d6f99af",
+            "name": "Hansraj"
+          },
+          "participantB": {
+            "id": "61ccd8af-efd3-401f-a3f8-0ffdfddf527b",
+            "name": "Guru Tech Bahadur Institute of Technology"
+          },
+          "winnerId": "61ccd8af-efd3-401f-a3f8-0ffdfddf527b",
+          "nextMatchId": "r1-m4",
+          "nextMatchSlot": "B"
+        },
+        {
+          "id": "r0-m10",
+          "roundIndex": 0,
+          "matchIndex": 10,
+          "participantA": {
+            "id": "e249a5d2-b84c-40cf-a5a0-b744172ec1cb",
+            "name": "Panipat Institute of Engineering and Technology"
+          },
+          "participantB": {
+            "id": "f2585f5a-59f6-4e11-ad39-f88b6a91fc42",
+            "name": "ABES Engineering College"
+          },
+          "winnerId": "e249a5d2-b84c-40cf-a5a0-b744172ec1cb",
+          "nextMatchId": "r1-m5",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r0-m11",
+          "roundIndex": 0,
+          "matchIndex": 11,
+          "participantA": {
+            "id": "23826847-1cec-49b6-93f8-0042db552b0f",
+            "name": "Motilal Nehru College"
+          },
+          "participantB": {
+            "id": "64faaf3a-684c-42e3-bf4d-e65fbc8a13bc",
+            "name": "Indraprastha Engineering College"
+          },
+          "winnerId": "23826847-1cec-49b6-93f8-0042db552b0f",
+          "nextMatchId": "r1-m5",
+          "nextMatchSlot": "B"
+        },
+        {
+          "id": "r0-m12",
+          "roundIndex": 0,
+          "matchIndex": 12,
+          "participantA": {
+            "id": "3c7ddf6f-88eb-41f7-a197-8a2b8f60635a",
+            "name": "THE NORTHCAP UNIVERSITY GURGAON"
+          },
+          "participantB": {
+            "id": "6d3d2841-f27a-4afa-9a9c-34cdc837585b",
+            "name": "PGDAV"
+          },
+          "winnerId": null,
+          "nextMatchId": "r1-m6",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r0-m13",
+          "roundIndex": 0,
+          "matchIndex": 13,
+          "participantA": {
+            "id": "51f7a1af-41c8-4a12-a46a-1211a5f62f7c",
+            "name": "NIIT Neemrana"
+          },
+          "participantB": {
+            "id": "2c940c0d-fb4f-4d1d-a6bc-9067d34e7701",
+            "name": "Ajay Kumar Garg  engineering college, Uttar Pradesh"
+          },
+          "winnerId": null,
+          "nextMatchId": "r1-m6",
+          "nextMatchSlot": "B"
+        },
+        {
+          "id": "r0-m14",
+          "roundIndex": 0,
+          "matchIndex": 14,
+          "participantA": {
+            "id": "f9ed3784-0324-4c39-ab50-6db29cce6444",
+            "name": "MSI"
+          },
+          "participantB": {
+            "id": "463946ed-dd92-4a81-a018-225a87db6f8c",
+            "name": "Eshan College of Management & Engineering"
+          },
+          "winnerId": null,
+          "nextMatchId": "r1-m7",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r0-m15",
+          "roundIndex": 0,
+          "matchIndex": 15,
+          "participantA": {
+            "id": "887b2bff-76f2-4579-a3b3-e929197da16e",
+            "name": "ITS Engineering College"
+          },
+          "participantB": {
+            "id": "75c0ae72-912e-408c-ae69-510d54d20939",
+            "name": "KIPM College of Engineering and Technology"
+          },
+          "winnerId": null,
+          "nextMatchId": "r1-m7",
+          "nextMatchSlot": "B"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "name": "Round 2",
+      "matches": [
+        {
+          "id": "r1-m0",
+          "roundIndex": 1,
+          "matchIndex": 0,
+          "participantA": {
+            "id": "84632e53-fd65-46f3-9b29-db0bb0c0b739",
+            "name": "SRM NCR"
+          },
+          "participantB": {
+            "id": "1d778017-566f-4140-927a-4fa794ee9d83",
+            "name": "AMITY UNIVERSITY, NOIDA"
+          },
+          "winnerId": "1d778017-566f-4140-927a-4fa794ee9d83",
+          "nextMatchId": "r2-m0",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r1-m1",
+          "roundIndex": 1,
+          "matchIndex": 1,
+          "participantA": {
+            "id": "b4cd24d4-0e9e-4e29-ba95-011e9504622f",
+            "name": "KRMU"
+          },
+          "participantB": {
+            "id": "6dba897b-03db-4786-b7ca-b4818f40c700",
+            "name": "DGI"
+          },
+          "winnerId": "b4cd24d4-0e9e-4e29-ba95-011e9504622f",
+          "nextMatchId": "r2-m0",
+          "nextMatchSlot": "B"
+        },
+        {
+          "id": "r1-m2",
+          "roundIndex": 1,
+          "matchIndex": 2,
+          "participantA": {
+            "id": "271cbadb-d762-4fb3-a818-acecd6781787",
+            "name": "NIET"
+          },
+          "participantB": {
+            "id": "37ed1aee-1fe4-4ab3-84ca-9d5834b22143",
+            "name": "BVIMR"
+          },
+          "winnerId": null,
+          "nextMatchId": "r2-m1",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r1-m3",
+          "roundIndex": 1,
+          "matchIndex": 3,
+          "participantA": {
+            "id": "0f838b26-303b-4160-959a-064d10b6718f",
+            "name": "Bennett University"
+          },
+          "participantB": {
+            "id": "43849dea-ade4-4bfe-a7f3-312acd54e4ec",
+            "name": "GBPEC"
+          },
+          "winnerId": null,
+          "nextMatchId": "r2-m1",
+          "nextMatchSlot": "B"
+        },
+        {
+          "id": "r1-m4",
+          "roundIndex": 1,
+          "matchIndex": 4,
+          "participantA": {
+            "id": "4f9da71e-75a0-4a0a-b820-a9dcf52bbe15",
+            "name": "VIPS"
+          },
+          "participantB": {
+            "id": "61ccd8af-efd3-401f-a3f8-0ffdfddf527b",
+            "name": "Guru Tech Bahadur Institute of Technology"
+          },
+          "winnerId": null,
+          "nextMatchId": "r2-m2",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r1-m5",
+          "roundIndex": 1,
+          "matchIndex": 5,
+          "participantA": {
+            "id": "e249a5d2-b84c-40cf-a5a0-b744172ec1cb",
+            "name": "Panipat Institute of Engineering and Technology"
+          },
+          "participantB": {
+            "id": "23826847-1cec-49b6-93f8-0042db552b0f",
+            "name": "Motilal Nehru College"
+          },
+          "winnerId": null,
+          "nextMatchId": "r2-m2",
+          "nextMatchSlot": "B"
+        },
+        {
+          "id": "r1-m6",
+          "roundIndex": 1,
+          "matchIndex": 6,
+          "participantA": null,
+          "participantB": null,
+          "winnerId": null,
+          "nextMatchId": "r2-m3",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r1-m7",
+          "roundIndex": 1,
+          "matchIndex": 7,
+          "participantA": null,
+          "participantB": null,
+          "winnerId": null,
+          "nextMatchId": "r2-m3",
+          "nextMatchSlot": "B"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Quarterfinals",
+      "matches": [
+        {
+          "id": "r2-m0",
+          "roundIndex": 2,
+          "matchIndex": 0,
+          "participantA": {
+            "id": "1d778017-566f-4140-927a-4fa794ee9d83",
+            "name": "AMITY UNIVERSITY, NOIDA"
+          },
+          "participantB": {
+            "id": "b4cd24d4-0e9e-4e29-ba95-011e9504622f",
+            "name": "KRMU"
+          },
+          "winnerId": null,
+          "nextMatchId": "r3-m0",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r2-m1",
+          "roundIndex": 2,
+          "matchIndex": 1,
+          "participantA": null,
+          "participantB": null,
+          "winnerId": null,
+          "nextMatchId": "r3-m0",
+          "nextMatchSlot": "B"
+        },
+        {
+          "id": "r2-m2",
+          "roundIndex": 2,
+          "matchIndex": 2,
+          "participantA": null,
+          "participantB": null,
+          "winnerId": null,
+          "nextMatchId": "r3-m1",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r2-m3",
+          "roundIndex": 2,
+          "matchIndex": 3,
+          "participantA": null,
+          "participantB": null,
+          "winnerId": null,
+          "nextMatchId": "r3-m1",
+          "nextMatchSlot": "B"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Semifinals",
+      "matches": [
+        {
+          "id": "r3-m0",
+          "roundIndex": 3,
+          "matchIndex": 0,
+          "participantA": null,
+          "participantB": null,
+          "winnerId": null,
+          "nextMatchId": "r4-m0",
+          "nextMatchSlot": "A"
+        },
+        {
+          "id": "r3-m1",
+          "roundIndex": 3,
+          "matchIndex": 1,
+          "participantA": null,
+          "participantB": null,
+          "winnerId": null,
+          "nextMatchId": "r4-m0",
+          "nextMatchSlot": "B"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Finals",
+      "matches": [
+        {
+          "id": "r4-m0",
+          "roundIndex": 4,
+          "matchIndex": 0,
+          "participantA": null,
+          "participantB": null,
+          "winnerId": null,
+          "nextMatchId": null
+        }
+      ]
+    }
+  ],
+  "isLocked": false,
+  "status": "active",
+  "settings": {
+    "type": "seed",
+    "format": "single"
+  }
+}
